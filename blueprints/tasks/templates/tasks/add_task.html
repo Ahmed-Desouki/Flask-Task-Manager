@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Add Task{% endblock %}
+
+{% block content %}
+    <h1>Add Task</h1>
+    <form method="POST" action="{{ url_for('tasks.add_task') }}">
+        <label for="title">Task Name:</label>
+        <input type="text" id="title" name="title" required><br><br>
+        <label for="description">Task Description:</label>
+        <textarea id="description" name="description" required></textarea><br><br>
+        <label for="completed">Completed:</label>
+        <input type="checkbox" id="completed" name="completed"><br><br>
+        <input type="submit" value="Add Task">
+    </form>
+{% endblock %}
